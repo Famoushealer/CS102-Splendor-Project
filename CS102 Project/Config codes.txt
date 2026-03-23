@@ -1,0 +1,2 @@
+javac -d classes -cp . src/splendor/Main.java
+java -cp classes src/splendor/Main
